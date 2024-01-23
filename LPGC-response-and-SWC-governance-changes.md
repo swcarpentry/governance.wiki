@@ -21,15 +21,15 @@ There will be a big push in the Spring for volunteers to update the Git lesson, 
 
 Who are the committee members:
 * Samantha Ahern, UK
-- An Instructor and Trainer
-- Co-Chair of the Software Carpentry LPGC
+  - An Instructor and Trainer
+  - Co-Chair of the Software Carpentry LPGC
 
 * Martino Sorbaro, Italy
-- Secretary of the Software Carpentry LPGC
+  - Secretary of the Software Carpentry LPGC
 
 * Valentina Hurtado-McCormick
-- Co-chair of the Software Carpentry LPGC
+  - Co-chair of the Software Carpentry LPGC
 
 * Menglan
-- Member of the former Software Carpentry CAC.
+  - Member of the former Software Carpentry CAC.
 
