@@ -1,35 +1,36 @@
 Hi all!
 
-Like you all we were surprised, upset and a little taken aback by the loss of several members of the Carpentries Core Team. Our thoughts and best wishes are with all those who have been affected.
+Like you all, we were surprised, upset, and a little taken aback by the loss of several members of the Carpentries Core Team. Our thoughts and best wishes are with all those who have been affected.
 
-With a reduction in core team support available, what does this mean for Software Carpentry Governance and the maintenanace and development of lesson materials? These are the most difficult conversations we have had in the past year as the Lesson Programme Governance Committee (LPGC).
+What does a reduction in Core Team support available mean for Software Carpentry Governance and the maintenance and development of lesson materials? These are the most difficult conversations we have had in the past year as the Lesson Programme Governance Committee (LPGC).
 
-The LPGC was [founded last year](https://carpentries.org/blog/2023/05/welcoming-lpgcs/) with the aims of overseeing strategy and policy for each lesson programme (Software Carpentry, Data Carpentry, Library Carpentry). In particular, the LPGC's [main tasks](https://carpentries.org/blog/2023/01/lpgc-call-for-volunteers/) include discussing high-level changes to the curriculum, identifying priorities, monitoring the health of lessons, advocating for the lesson programme within the community, reporting to the Core Team, and ensuring information on the website is up-to-date.
+The LPGC was [founded last year](https://carpentries.org/blog/2023/05/welcoming-lpgcs/) with the aims of overseeing strategy and policy for each lesson programme (Software Carpentry, Data Carpentry, and Library Carpentry). In particular, the LPGC's [main tasks](https://carpentries.org/blog/2023/01/lpgc-call-for-volunteers/) include discussing high-level changes to the curriculum, identifying priorities, monitoring the health of lessons, advocating for the lesson programme within the community, reporting to the Core Team, and ensuring information on the website is up-to-date.
 
-With your support, we plan to **merge the Software Carpentry LPGC with the Software Carpentry Curriculum Advisory Committee** (CAC), which oversees the maintainance of lessons and coordinates Software Carpentry Maintainers. This will enable us to ensure more responsiveness and activity, even with a reduced support from the Core Team. As a single committee, we will continue the LPGC work in moving the SWC curricula forward, but also support the existing curricula. None of these changes will affect Data Carpentry or Library Carpentry.
+With your support, we plan to **merge the Software Carpentry LPGC with the Software Carpentry Curriculum Advisory Committee** (CAC), which oversees the maintenance of lessons and coordinates Software Carpentry Maintainers. This will enable us to ensure more responsiveness and activity, even with reduced support from the Core Team. As a single committee, we will continue the LPGC work in moving the SWC curricula forward while also supporting the existing curricula. None of these changes will affect Data Carpentry or Library Carpentry.
 
-The remit of the committee will be:
+Starting this month, the remit of the committee will be:
 1. Continue with former LPGC duties: auditing lessons, promoting incubator lessons, updating the curriculum (and coordinating big updates), communication, and general policy and governance for Software Carpentry.
 2. Continue with former CAC duties: approve major changes in lessons as stated in the [CAC consultation rubric](https://docs.carpentries.org/topic_folders/lesson_development/cac-consult-rubric.html).
 3. Assist the Core Team when needed.
+Our first SWC Governors meeting will be held this Thursday, 29th of February.
+
 
 We can only do this with your help.
 
-In particular, we need maintainers for some of the core and additional lessons in the current lesson programme.
-
-There will be a big push in the Spring for volunteers to update the Git lesson, which we are hoping to tie in to some community events.
+In particular, we need maintainers for some of the core and additional lessons in the current lesson programme. There will be a big push in the Spring for volunteers to update the Git lesson, which we are hoping to tie into some community events.
 
 Who are the committee members:
 * Samantha Ahern, UK
-  - An Instructor and Trainer
-  - Co-Chair of the Software Carpentry LPGC
+  - An Instructor and Trainer.
+  - Co-Chair of the Software Carpentry LPGC.
 
 * Martino Sorbaro, Italy
-  - Secretary of the Software Carpentry LPGC
+  - Maintainer (Python lesson). 
+  - Secretary of the Software Carpentry LPGC.
 
-* Valentina Hurtado-McCormick
-  - Co-chair of the Software Carpentry LPGC
+* Valentina Hurtado-McCormick, Australia
+  - Maintainer (Shell Genomics lesson).   
+  - Co-chair of the Software Carpentry LPGC.
 
-* Menglan
+* Menglan, USA
   - Member of the former Software Carpentry CAC.
-
