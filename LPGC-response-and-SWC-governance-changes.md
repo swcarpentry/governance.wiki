@@ -12,11 +12,10 @@ Starting this month, the remit of the committee will be:
 1. Continue with former LPGC duties: auditing lessons, promoting incubator lessons, updating the curriculum (and coordinating big updates), communication, and general policy and governance for Software Carpentry.
 2. Continue with former CAC duties: approve major changes in lessons as stated in the [CAC consultation rubric](https://docs.carpentries.org/topic_folders/lesson_development/cac-consult-rubric.html).
 3. Assist the Core Team when needed.
+
 Our first SWC Governors meeting will be held this Thursday, 29th of February.
 
-
 We can only do this with your help.
-
 In particular, we need maintainers for some of the core and additional lessons in the current lesson programme. There will be a big push in the Spring for volunteers to update the Git lesson, which we are hoping to tie into some community events.
 
 Who are the committee members:
