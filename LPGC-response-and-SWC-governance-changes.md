@@ -23,13 +23,15 @@ Who are the committee members:
   - An Instructor and Trainer.
   - Co-Chair of the Software Carpentry LPGC.
 
-* Martino Sorbaro, Italy
-  - Maintainer (Python lesson). 
-  - Secretary of the Software Carpentry LPGC.
-
 * Valentina Hurtado-McCormick, Australia
   - Maintainer (Shell Genomics lesson).   
   - Co-chair of the Software Carpentry LPGC.
 
-* Menglan, USA
+* Martino Sorbaro, Italy
+  - Maintainer (Python lesson). 
+  - Secretary of the Software Carpentry LPGC.
+
+* Menglan Xiang, USA
+  - Instructor
   - Member of the former Software Carpentry CAC.
+  
