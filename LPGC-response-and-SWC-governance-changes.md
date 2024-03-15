@@ -26,13 +26,13 @@ The Lesson Program Governance Committee is now your point of contact for issues 
 ### For developers of Incubator lessons
 We are open to considering new lessons to be included in the Software Carpentry official curricula. Please contact us if you would like to propose your lesson as a candidate once it's in a stable state.
 
-The email address for contacting the committee is **swc-governors@lists.carpentries.org**. We look forward to working with you all in the next chapter of Software Carpentry governance.
+The email address for contacting the committee is **swc-governors@lists.carpentries.org**. We look forward to working with you in the next chapter of Software Carpentry governance.
 
 ## Who are the committee members:
 Members were initially picked by the Core Team after an application process. In the future, they are set to be elected by the community every two years.
 
 * Samantha Ahern, UK
-  - An Instructor and Trainer.
+  - Instructor and Trainer.
   - Co-Chair of the Software Carpentry LPGC.
 
 * Valentina Hurtado-McCormick, Australia
@@ -45,6 +45,6 @@ Members were initially picked by the Core Team after an application process. In 
   - Secretary of the Software Carpentry LPGC.
 
 * Menglan Xiang, USA
-  - Instructor
+  - Instructor.
   - Member of the former Software Carpentry CAC.
   
